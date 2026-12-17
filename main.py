@@ -17,7 +17,7 @@ ENTRY = (
     "programme for this codebase, and witnesses do not travel."
 )
 
-MAX_CHARS = 280
+MAX_CHARS = 280  # competition limit, verified against the kit rules
 
 
 def validate(text: str) -> None:
